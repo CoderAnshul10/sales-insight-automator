@@ -25,12 +25,9 @@ class Settings(BaseSettings):
     AI_MODEL_GROQ: str = "llama3-8b-8192"
 
     # ── Email ─────────────────────────────────────────────────────────────────
-    SMTP_HOST: str = "smtp.gmail.com"
-    SMTP_PORT: int = 587
-    SMTP_USER: str = ""
-    SMTP_PASSWORD: str = ""
+    RESEND_API_KEY: str = ""
     EMAIL_FROM_NAME: str = "Sales Insight Automator"
-    EMAIL_FROM_ADDRESS: str = ""
+    EMAIL_FROM_ADDRESS: str = "onboarding@resend.dev"
 
     # ── File Upload ───────────────────────────────────────────────────────────
     MAX_FILE_SIZE_MB: int = 10
@@ -45,3 +42,5 @@ class Settings(BaseSettings):
 
 
 settings = Settings()
+
+#hsd w
